@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tableau de bord conducteur</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-200 min-h-screen flex">
+
+  <!-- Sidebar -->
+  <aside class="w-60 bg-slate-900 text-slate-300 flex flex-col p-4 shrink-0">
+    <div class="flex items-center gap-2 mb-8 px-2">
+      <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white text-sm font-semibold">ND</div>
+      <span class="text-white font-semibold text-sm">NiouDem</span>
+    </div>
+
+    <nav class="flex flex-col gap-1 text-sm">
+      <a href="index.html" class="flex items-center gap-3 px-3 py-2 rounded-lg bg-slate-800 text-white">
+        <span></span> Tableau de bord
+      </a>
+      <a href="ajouter-trajet.html" class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-white transition">
+        <span></span> Ajouter un trajet
+      </a>
+      <a href="demarrer-trajet.html" class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-white transition">
+        <span></span> Démarrer un trajet
+      </a>
+      <a href="terminer-trajet.html" class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-white transition">
+        <span></span> Terminer un trajet
+      </a>
+      <a href="annuler-trajet.html" class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-white transition">
+        <span></span> Annuler un trajet
+      </a>
+    </nav>
+
+    <div class="mt-auto pt-4 border-t border-slate-700">
+      <a href="login.html" class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white transition text-sm">
+        <span>↩</span> Déconnexion
+      </a>
+    </div>
+  </aside>
+
+  <!-- Contenu principal -->
+  <div class="flex-1 flex flex-col">
+
+    <!-- Entête -->
+    <header class="bg-slate-50 border-b border-slate-300 px-6 py-4 flex items-center justify-between">
+      <div>
+        <h1 class="text-lg font-semibold text-gray-800">Tableau de bord</h1>
+        <p class="text-xs text-gray-400">Bienvenue, gérez vos trajets</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-sm font-semibold">MD</div>
+        <div class="text-sm">
+          <p class="text-gray-800 font-medium leading-tight">Moussa Diop</p>
+          <p class="text-xs text-gray-400 leading-tight">Conducteur</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Corps -->
+    <main class="flex-1 p-6">
+
+      <div class="bg-slate-50 rounded-2xl shadow-md border border-slate-300 p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-sm font-semibold text-gray-800">Liste des réservations</h2>
+          <span class="text-xs text-gray-400">5 réservations</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead>
+              <tr class="border-b border-slate-200 text-xs text-gray-400">
+                <th class="py-2 pr-4 font-medium">Passager</th>
+                <th class="py-2 pr-4 font-medium">Trajet</th>
+                <th class="py-2 pr-4 font-medium">Date</th>
+                <th class="py-2 pr-4 font-medium">Places</th>
+                <th class="py-2 pr-4 font-medium">Prix</th>
+                <th class="py-2 pr-4 font-medium">Statut</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="py-3 pr-4 text-gray-800 font-medium">Awa Ndiaye</td>
+                <td class="py-3 pr-4 text-gray-600">Dakar &rarr; Thiès</td>
+                <td class="py-3 pr-4 text-gray-600">08 juil. 2026</td>
+                <td class="py-3 pr-4 text-gray-600">2</td>
+                <td class="py-3 pr-4 text-gray-600">5 000 FCFA</td>
+                <td class="py-3 pr-4">
+                  <span class="text-xs bg-green-50 text-green-700 px-3 py-1 rounded-lg">Confirmée</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 text-gray-800 font-medium">Modou Fall</td>
+                <td class="py-3 pr-4 text-gray-600">Dakar &rarr; Thiès</td>
+                <td class="py-3 pr-4 text-gray-600">08 juil. 2026</td>
+                <td class="py-3 pr-4 text-gray-600">1</td>
+                <td class="py-3 pr-4 text-gray-600">2 500 FCFA</td>
+                <td class="py-3 pr-4">
+                  <span class="text-xs bg-green-50 text-green-700 px-3 py-1 rounded-lg">Confirmée</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 text-gray-800 font-medium">Fatou Diallo</td>
+                <td class="py-3 pr-4 text-gray-600">Dakar &rarr; Saint-Louis</td>
+                <td class="py-3 pr-4 text-gray-600">10 juil. 2026</td>
+                <td class="py-3 pr-4 text-gray-600">3</td>
+                <td class="py-3 pr-4 text-gray-600">12 000 FCFA</td>
+                <td class="py-3 pr-4">
+                  <span class="text-xs bg-yellow-50 text-yellow-700 px-3 py-1 rounded-lg">En attente</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 text-gray-800 font-medium">Ousmane Sarr</td>
+                <td class="py-3 pr-4 text-gray-600">Dakar &rarr; Mbour</td>
+                <td class="py-3 pr-4 text-gray-600">05 juil. 2026</td>
+                <td class="py-3 pr-4 text-gray-600">1</td>
+                <td class="py-3 pr-4 text-gray-600">3 000 FCFA</td>
+                <td class="py-3 pr-4">
+                  <span class="text-xs bg-gray-100 text-gray-600 px-3 py-1 rounded-lg">Terminée</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 text-gray-800 font-medium">Bineta Sy</td>
+                <td class="py-3 pr-4 text-gray-600">Dakar &rarr; Mbour</td>
+                <td class="py-3 pr-4 text-gray-600">05 juil. 2026</td>
+                <td class="py-3 pr-4 text-gray-600">2</td>
+                <td class="py-3 pr-4 text-gray-600">6 000 FCFA</td>
+                <td class="py-3 pr-4">
+                  <span class="text-xs bg-red-50 text-red-600 px-3 py-1 rounded-lg">Annulée</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

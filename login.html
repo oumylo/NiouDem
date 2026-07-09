@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connexion conducteur</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-200 min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-slate-50 rounded-2xl shadow-lg border border-slate-300 p-8 max-w-sm w-full">
+
+    <a href="accueil.html" class="text-sm text-gray-400 hover:text-gray-600 inline-block mb-4">&larr; Retour</a>
+
+    <div class="flex items-center gap-2 mb-6">
+      <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center text-white text-sm font-semibold">ND</div>
+      <span class="text-gray-800 font-semibold">NiouDem</span>
+    </div>
+
+    <h1 class="text-lg font-semibold text-gray-800">Connexion conducteur</h1>
+    <p class="text-xs text-gray-400 mb-6">Accédez à votre espace de gestion des trajets</p>
+
+    <form class="space-y-4">
+
+      <div>
+        <label class="block text-xs text-gray-500 mb-1">Adresse email</label>
+        <input type="email" placeholder="conducteur@mail.com"
+          class="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-xs text-gray-500 mb-1">Mot de passe</label>
+        <input type="password" placeholder="••••••••"
+          class="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div class="flex items-center justify-between text-xs">
+        <label class="flex items-center gap-2 text-gray-500">
+         
+        </label>
+        <a href="#" class="text-blue-600 hover:underline">Mot de passe oublié ?</a>
+      </div>
+
+    
+      <a href="index.html"
+        class="block w-full text-center bg-blue-600 text-white py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+        Se connecter
+      </a>
+
+    </form>
+
+    <p class="text-xs text-gray-400 text-center mt-6">
+      Pas encore de compte ? <a href="#" class="text-blue-600 hover:underline">Créer un compte conducteur</a>
+    </p>
+
+  </div>
+
+</body>
+</html>
